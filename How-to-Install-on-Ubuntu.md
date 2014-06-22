@@ -1,5 +1,5 @@
 1. Download tar ball <br>
-  [http://xfs.jp/IPyBm](Download Link)
+  [Download Link](http://xfs.jp/IPyBm)
 2. Unpack tar ball <br>
   `tar zxvf "KABURAGI-1.3.1.6(Eng).tar.gz"`
 3. Change Directory <br>
