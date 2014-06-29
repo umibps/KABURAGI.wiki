@@ -1,5 +1,5 @@
 1. Ubuntu用のファイルをダウンロードします。<br>
-  [ダウンロードリンク](http://xfs.jp/HAFvo) <br>
+  [ダウンロードリンク](http://firestorage.jp/download/04b915299023b07e373800055f403dad02b34ce3) <br>
 2. ダウンロードしたファイルを解凍します。 <br>
   `tar zxvf KABURAGI-1.3.1.6.tar.gz` <br>
 3. 解凍したフォルダに移動します。 <br>
