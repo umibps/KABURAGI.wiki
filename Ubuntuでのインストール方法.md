@@ -1,7 +1,7 @@
 1. Ubuntu用のファイルをダウンロードします。<br>
-  [ダウンロードリンク](http://firestorage.jp/download/04b915299023b07e373800055f403dad02b34ce3) <br>
+  [ダウンロードリンク](http://firestorage.jp/download/398a64fec6d0e10e6f2613a83a5ccc6c7457b5a8) <br>
 2. ダウンロードしたファイルを解凍します。 <br>
-  `tar zxvf KABURAGI-1.3.1.6.tar.gz` <br>
+  `tar zxvf KABURAGI-1.3.2.4.tar.gz` <br>
 3. 解凍したフォルダに移動します。 <br>
   `cd KABURAGI` <br>
 4. configureファイルに実行権限を付与します。
@@ -12,9 +12,11 @@
   必要に応じて「y」を入力してください。 <br>
 6. makeを実行します。 <br>
   `make` <br>
-7. make installを管理者権限で実行します。 <br>
+7. make plug-inを実行します。 <br>
+  `make plug-in` <br>
+8. make installを管理者権限で実行します。 <br>
   `sudo make install` <br>
-8. make shortcutを**_ユーザー権限_**で実行します。 <br>
+9. make shortcutを**_ユーザー権限_**で実行します。 <br>
   `make shortcut` (sudoは付けないでください) <br>
 成功したらデスクトップにショートカットが作成されます。
 ![デスクトップのショートカット](https://camo.githubusercontent.com/ca9f05e9a6641d7389407d7b1e590598aae72873/68747470733a2f2f64336a3576776f6d6566763436632e636c6f756466726f6e742e6e65742f70686f746f732f6c617267652f3835373736303733302e706e673f31343033343137313230) <br>
