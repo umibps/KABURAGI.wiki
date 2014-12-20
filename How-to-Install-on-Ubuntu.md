@@ -1,7 +1,7 @@
 1. Download tar ball <br>
-  [Download Link](http://firestorage.jp/download/7a8a3cd7377432d8ad00b3df93be54138eaaacf1)
+  [Download Link](http://firestorage.jp/download/a13e86982bd2ab9b9bef4bb6ce44faf636685897)
 2. Unpack tar ball <br>
-  `tar zxvf "KABURAGI-1.3.1.6(Eng).tar.gz"`
+  `tar zxvf "KABURAGI-1.3.2.4(Eng).tar.gz"`
 3. Change Directory <br>
   `cd KABURAGI`
 4. Change Permition of configure file <br>
@@ -11,9 +11,11 @@
   (Password will be required) <br>
 6. Execute make <br>
   `sudo make`
-7. Execute make install <br>
+7. Execute make plug-in <br>
+  `sudo make plug-in`
+8. Execute make install <br>
   `sudo make install`
-8. Execute make shortcut <br>
+9. Execute make shortcut <br>
   `make shortcut`
   (not sudo) <br>
 <br>
