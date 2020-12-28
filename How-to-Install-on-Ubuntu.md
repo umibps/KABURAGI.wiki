@@ -1,7 +1,7 @@
 1. Download tar ball <br>
-  [Download Link](http://firestorage.jp/download/8308a8071daf1b6471337fa4c5b95e3fa4b803df)
+  [Download Link](https://firestorage.com/download/fd8588fbd9fa7e6594a767c7cc43ecd4e114b743)
 2. Unpack tar ball <br>
-  `tar zxvf "KABURAGI_1.5.0.0(Eng).tar.gz"`
+  `tar zxvf "KABURAGI_1.5.0.1(Eng).tar.gz"`
 3. Change Directory <br>
   `cd KABURAGI`
 4. Change Permition of configure file <br>
