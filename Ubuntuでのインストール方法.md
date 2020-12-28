@@ -1,7 +1,7 @@
 1. Ubuntu用のファイルをダウンロードします。<br>
-  [ダウンロードリンク](http://firestorage.jp/download/dc16673165b855362b28b9b740dccfacbf2a1783) <br>
+  [ダウンロードリンク](https://firestorage.jp/download/1599167b8a2b026565f846c426f75f197e7a0dac) <br>
 2. ダウンロードしたファイルを解凍します。 <br>
-  `tar zxvf KABURAGI_1.5.0.0.tar.gz` <br>
+  `tar zxvf KABURAGI_1.5.0.1.tar.gz` <br>
 3. 解凍したフォルダに移動します。 <br>
   `cd KABURAGI` <br>
 4. configureファイルに実行権限を付与します。
